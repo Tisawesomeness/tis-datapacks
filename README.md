@@ -6,7 +6,7 @@ A collection of small quality-of-life datapacks.
 
 Lets bookshelves power enchanting tables through more blocks.
 
-**[Modrinth Download]()**
+**[Modrinth Download](https://modrinth.com/datapack/let-me-enchant)**
 
 ## Speedy Flying Mobs
 

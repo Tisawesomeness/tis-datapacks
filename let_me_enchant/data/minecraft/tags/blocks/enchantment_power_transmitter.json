@@ -1,144 +1,561 @@
 {
   "replace": false,
   "values": [
-    "minecraft:amethyst_cluster",
-    "minecraft:attached_melon_stem",
-    "minecraft:attached_pumpkin_stem",
-    "minecraft:azalea",
-    "minecraft:bamboo",
-    "minecraft:bell",
-    "minecraft:big_dripleaf",
-    "minecraft:big_dripleaf_stem",
-    "minecraft:black_stained_glass_pane",
-    "minecraft:blue_stained_glass_pane",
-    "minecraft:brewing_stand",
-    "minecraft:brown_mushroom",
-    "minecraft:brown_stained_glass_pane",
-    "minecraft:cactus",
-    "minecraft:cake",
-    "minecraft:calibrated_sculk_sensor",
-    "minecraft:chain",
-    "minecraft:chest",
-    "minecraft:chorus_flower",
-    "minecraft:chorus_plant",
-    "minecraft:cobweb",
-    "minecraft:cocoa",
-    "minecraft:conduit",
-    "minecraft:comparator",
-    "minecraft:creeper_head",
-    "minecraft:creeper_wall_head",
-    "minecraft:crimson_fungus",
-    "minecraft:cyan_stained_glass_pane",
-    "minecraft:daylight_detector",
-    "minecraft:dead_brain_coral",
-    "minecraft:dead_brain_coral_fan",
-    "minecraft:dead_brain_coral_wall_fan",
-    "minecraft:dead_bubble_coral",
-    "minecraft:dead_bubble_coral_fan",
-    "minecraft:dead_bubble_coral_wall_fan",
-    "minecraft:dead_fire_coral",
-    "minecraft:dead_fire_coral_fan",
-    "minecraft:dead_fire_coral_wall_fan",
-    "minecraft:dead_horn_coral",
-    "minecraft:dead_horn_coral_fan",
-    "minecraft:dead_horn_coral_wall_fan",
-    "minecraft:dead_tube_coral",
-    "minecraft:dead_tube_coral_fan",
-    "minecraft:dead_tube_coral_wall_fan",
-    "minecraft:decorated_pot",
-    "minecraft:dragon_egg",
-    "minecraft:dragon_head",
-    "minecraft:dragon_wall_head",
-    "minecraft:enchanting_table",
-    "minecraft:end_rod",
-    "minecraft:ender_chest",
-    "minecraft:flowering_azalea",
-    "minecraft:frogspawn",
-    "minecraft:glass_pane",
-    "minecraft:gray_stained_glass_pane",
-    "minecraft:green_stained_glass_pane",
-    "minecraft:grindstone",
-    "minecraft:hopper",
-    "minecraft:iron_bars",
-    "minecraft:kelp",
-    "minecraft:kelp_plant",
-    "minecraft:ladder",
-    "minecraft:lantern",
-    "minecraft:lectern",
-    "minecraft:lever",
-    "minecraft:light_blue_stained_glass_pane",
-    "minecraft:light_gray_stained_glass_pane",
-    "minecraft:lightning_rod",
-    "minecraft:lily_pad",
-    "minecraft:lime_stained_glass_pane",
-    "minecraft:magenta_stained_glass_pane",
-    "minecraft:mangrove_roots",
-    "minecraft:moss_carpet",
-    "minecraft:moving_piston",
-    "minecraft:nether_wart",
-    "minecraft:orange_stained_glass_pane",
-    "minecraft:piglin_head",
-    "minecraft:piglin_wall_head",
-    "minecraft:pink_stained_glass_pane",
-    "minecraft:piston_head",
-    "minecraft:pointed_dripstone",
-    "minecraft:player_head",
-    "minecraft:player_wall_head",
-    "minecraft:purple_stained_glass_pane",
-    "minecraft:red_mushroom",
-    "minecraft:red_stained_glass_pane",
-    "minecraft:redstone_wire",
-    "minecraft:repeater",
-    "minecraft:scaffolding",
-    "minecraft:sculk_sensor",
-    "minecraft:sculk_shrieker",
-    "minecraft:sculk_vein",
-    "minecraft:sea_pickle",
-    "minecraft:skeleton_skull",
-    "minecraft:skeleton_wall_skull",
-    "minecraft:small_dripleaf",
-    "minecraft:sniffer_egg",
-    "minecraft:soul_lantern",
-    "minecraft:spawner",
-    "minecraft:spore_blossom",
-    "minecraft:stonecutter",
-    "minecraft:sugar_cane",
-    "minecraft:sweet_berry_bush",
-    "minecraft:trapped_chest",
-    "minecraft:tripwire",
-    "minecraft:tripwire_hook",
-    "minecraft:twisting_vines",
-    "minecraft:twisting_vines_plant",
-    "minecraft:warped_fungus",
-    "minecraft:weeping_vines",
-    "minecraft:weeping_vines_plant",
-    "minecraft:white_stained_glass_pane",
-    "minecraft:wither_skeleton_skull",
-    "minecraft:wither_skeleton_wall_skull",
-    "minecraft:yellow_stained_glass_pane",
-    "minecraft:zombie_head",
-    "minecraft:zombie_wall_head",
-    "#minecraft:all_signs",
-    "#minecraft:anvil",
-    "#minecraft:banners",
-    "#minecraft:beds",
-    "#minecraft:buttons",
-    "#minecraft:campfires",
-    "#minecraft:candle_cakes",
-    "#minecraft:candles",
-    "#minecraft:cave_vines",
-    "#minecraft:corals",
-    "#minecraft:crops",
-    "#minecraft:fence_gates",
-    "#minecraft:fences",
-    "#minecraft:flower_pots",
-    "#minecraft:flowers",
-    "#minecraft:leaves",
-    "#minecraft:pressure_plates",
-    "#minecraft:rails",
-    "#minecraft:saplings",
-    "#minecraft:wall_corals",
-    "#minecraft:walls",
-    "#minecraft:wool_carpets"
+    {
+      "id": "minecraft:amethyst_cluster",
+      "required": false
+    },
+    {
+      "id": "minecraft:attached_melon_stem",
+      "required": false
+    },
+    {
+      "id": "minecraft:attached_pumpkin_stem",
+      "required": false
+    },
+    {
+      "id": "minecraft:azalea",
+      "required": false
+    },
+    {
+      "id": "minecraft:bamboo",
+      "required": false
+    },
+    {
+      "id": "minecraft:bell",
+      "required": false
+    },
+    {
+      "id": "minecraft:big_dripleaf",
+      "required": false
+    },
+    {
+      "id": "minecraft:big_dripleaf_stem",
+      "required": false
+    },
+    {
+      "id": "minecraft:black_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:brewing_stand",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:cactus",
+      "required": false
+    },
+    {
+      "id": "minecraft:cake",
+      "required": false
+    },
+    {
+      "id": "minecraft:calibrated_sculk_sensor",
+      "required": false
+    },
+    {
+      "id": "minecraft:chain",
+      "required": false
+    },
+    {
+      "id": "minecraft:chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:chorus_flower",
+      "required": false
+    },
+    {
+      "id": "minecraft:chorus_plant",
+      "required": false
+    },
+    {
+      "id": "minecraft:cobweb",
+      "required": false
+    },
+    {
+      "id": "minecraft:cocoa",
+      "required": false
+    },
+    {
+      "id": "minecraft:conduit",
+      "required": false
+    },
+    {
+      "id": "minecraft:comparator",
+      "required": false
+    },
+    {
+      "id": "minecraft:creeper_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:creeper_wall_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:crimson_fungus",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:daylight_detector",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_brain_coral",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_brain_coral_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_brain_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_bubble_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_fire_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_horn_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_tube_coral_wall_fan",
+      "required": false
+    },
+    {
+      "id": "minecraft:decorated_pot",
+      "required": false
+    },
+    {
+      "id": "minecraft:dragon_egg",
+      "required": false
+    },
+    {
+      "id": "minecraft:dragon_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:dragon_wall_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:enchanting_table",
+      "required": false
+    },
+    {
+      "id": "minecraft:end_rod",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:flowering_azalea",
+      "required": false
+    },
+    {
+      "id": "minecraft:frogspawn",
+      "required": false
+    },
+    {
+      "id": "minecraft:glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:gray_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:grindstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:hopper",
+      "required": false
+    },
+    {
+      "id": "minecraft:iron_bars",
+      "required": false
+    },
+    {
+      "id": "minecraft:kelp",
+      "required": false
+    },
+    {
+      "id": "minecraft:kelp_plant",
+      "required": false
+    },
+    {
+      "id": "minecraft:ladder",
+      "required": false
+    },
+    {
+      "id": "minecraft:lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:lectern",
+      "required": false
+    },
+    {
+      "id": "minecraft:lever",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_blue_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_gray_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:lightning_rod",
+      "required": false
+    },
+    {
+      "id": "minecraft:lily_pad",
+      "required": false
+    },
+    {
+      "id": "minecraft:lime_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:magenta_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:moss_carpet",
+      "required": false
+    },
+    {
+      "id": "minecraft:moving_piston",
+      "required": false
+    },
+    {
+      "id": "minecraft:nether_wart",
+      "required": false
+    },
+    {
+      "id": "minecraft:orange_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:piglin_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:piglin_wall_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:piston_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:player_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:player_wall_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:purple_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:redstone_wire",
+      "required": false
+    },
+    {
+      "id": "minecraft:repeater",
+      "required": false
+    },
+    {
+      "id": "minecraft:scaffolding",
+      "required": false
+    },
+    {
+      "id": "minecraft:sculk_sensor",
+      "required": false
+    },
+    {
+      "id": "minecraft:sculk_shrieker",
+      "required": false
+    },
+    {
+      "id": "minecraft:sculk_vein",
+      "required": false
+    },
+    {
+      "id": "minecraft:sea_pickle",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton_skull",
+      "required": false
+    },
+    {
+      "id": "minecraft:skeleton_wall_skull",
+      "required": false
+    },
+    {
+      "id": "minecraft:small_dripleaf",
+      "required": false
+    },
+    {
+      "id": "minecraft:sniffer_egg",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_lantern",
+      "required": false
+    },
+    {
+      "id": "minecraft:spawner",
+      "required": false
+    },
+    {
+      "id": "minecraft:spore_blossom",
+      "required": false
+    },
+    {
+      "id": "minecraft:stonecutter",
+      "required": false
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "required": false
+    },
+    {
+      "id": "minecraft:sweet_berry_bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:trapped_chest",
+      "required": false
+    },
+    {
+      "id": "minecraft:tripwire",
+      "required": false
+    },
+    {
+      "id": "minecraft:tripwire_hook",
+      "required": false
+    },
+    {
+      "id": "minecraft:twisting_vines",
+      "required": false
+    },
+    {
+      "id": "minecraft:twisting_vines_plant",
+      "required": false
+    },
+    {
+      "id": "minecraft:warped_fungus",
+      "required": false
+    },
+    {
+      "id": "minecraft:weeping_vines",
+      "required": false
+    },
+    {
+      "id": "minecraft:weeping_vines_plant",
+      "required": false
+    },
+    {
+      "id": "minecraft:white_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skeleton_wall_skull",
+      "required": false
+    },
+    {
+      "id": "minecraft:yellow_stained_glass_pane",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_wall_head",
+      "required": false
+    },
+    {
+      "id": "#minecraft:all_signs",
+      "required": false
+    },
+    {
+      "id": "#minecraft:anvil",
+      "required": false
+    },
+    {
+      "id": "#minecraft:banners",
+      "required": false
+    },
+    {
+      "id": "#minecraft:beds",
+      "required": false
+    },
+    {
+      "id": "#minecraft:buttons",
+      "required": false
+    },
+    {
+      "id": "#minecraft:campfires",
+      "required": false
+    },
+    {
+      "id": "#minecraft:candle_cakes",
+      "required": false
+    },
+    {
+      "id": "#minecraft:candles",
+      "required": false
+    },
+    {
+      "id": "#minecraft:cave_vines",
+      "required": false
+    },
+    {
+      "id": "#minecraft:corals",
+      "required": false
+    },
+    {
+      "id": "#minecraft:crops",
+      "required": false
+    },
+    {
+      "id": "#minecraft:fence_gates",
+      "required": false
+    },
+    {
+      "id": "#minecraft:fences",
+      "required": false
+    },
+    {
+      "id": "#minecraft:flower_pots",
+      "required": false
+    },
+    {
+      "id": "#minecraft:flowers",
+      "required": false
+    },
+    {
+      "id": "#minecraft:leaves",
+      "required": false
+    },
+    {
+      "id": "#minecraft:pressure_plates",
+      "required": false
+    },
+    {
+      "id": "#minecraft:rails",
+      "required": false
+    },
+    {
+      "id": "#minecraft:saplings",
+      "required": false
+    },
+    {
+      "id": "#minecraft:wall_corals",
+      "required": false
+    },
+    {
+      "id": "#minecraft:walls",
+      "required": false
+    },
+    {
+      "id": "#minecraft:wool_carpets",
+      "required": false
+    }
   ]
 }
