@@ -626,6 +626,10 @@
       "required": false
     },
     {
+      "id": "#minecraft:speleothems",
+      "required": false
+    },
+    {
       "id": "#minecraft:wall_corals",
       "required": false
     },
