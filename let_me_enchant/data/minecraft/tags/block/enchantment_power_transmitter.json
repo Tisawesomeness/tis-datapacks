@@ -406,6 +406,10 @@
       "required": false
     },
     {
+      "id": "minecraft:shelf_mushroom",
+      "required": false
+    },
+    {
       "id": "minecraft:skeleton_skull",
       "required": false
     },
@@ -435,6 +439,10 @@
     },
     {
       "id": "minecraft:stonecutter",
+      "required": false
+    },
+    {
+      "id": "minecraft:straw_bed",
       "required": false
     },
     {
