@@ -250,6 +250,10 @@
       "required": false
     },
     {
+      "id": "minecraft:ice_crystal",
+      "required": false
+    },
+    {
       "id": "minecraft:iron_bars",
       "required": false
     },
